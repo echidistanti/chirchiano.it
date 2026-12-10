@@ -17,11 +17,15 @@ assets/favicon.svg
 robots.txt, sitemap.xml
 ```
 
-## Pubblicazione su Tophost
+## Pubblicazione
 
-1. Pannello Tophost → accesso FTP (o file manager web).
-2. Caricare tutto il contenuto di questa cartella nella cartella pubblica del dominio, mantenendo le sottocartelle `en/` e `assets/`.
-3. Se il pannello ha l'opzione per forzare HTTPS, attivarla.
+Il sito è pubblicato con GitHub Pages dal ramo `main` (cartella principale): ogni push su `main` va online in un paio di minuti.
+Il file `CNAME` contiene il dominio personalizzato (`www.chirchiano.it`); `.nojekyll` fa servire i file così come sono.
+
+Il dominio resta registrato su Tophost, dove si gestisce il DNS:
+- `@` → record A 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 e i quattro AAAA 2606:50c0:8000::153 … 2606:50c0:8003::153
+- `www` → CNAME `echidistanti.github.io`
+- i record MX, quelli per la posta e i TXT di verifica (Google, GitHub) non vanno toccati.
 
 ## Aggiornare i contenuti
 
