@@ -225,8 +225,8 @@ a.tile:hover .arrow {
   gap: 28px;
 }
 .portrait {
-  width: 120px;
-  height: 120px;
+  width: 168px;
+  height: 168px;
   border-radius: 50%;
   object-fit: cover;
   background: var(--chip);
@@ -487,6 +487,10 @@ footer {
   }
   .tile {
     padding: 20px;
+  }
+  .portrait {
+    width: 136px;
+    height: 136px;
   }
   a.tile.book {
     flex-direction: row;
