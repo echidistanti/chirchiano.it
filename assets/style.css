@@ -308,7 +308,12 @@ a.tile:hover .arrow {
 
 /* libri */
 .book {
+  display: flex;
+  flex-direction: column;
   gap: 16px;
+}
+.cover-link {
+  display: block;
 }
 .book .cover {
   width: 100%;
@@ -338,6 +343,30 @@ a.tile:hover .arrow {
   font-size: 13px;
   line-height: 1.45;
   color: var(--muted);
+}
+.buy {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+}
+.buy a {
+  padding: 4px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+.buy a:hover,
+.buy a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.buy a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* testi scelti */
@@ -492,9 +521,12 @@ footer {
     width: 136px;
     height: 136px;
   }
-  a.tile.book {
+  .tile.book {
     flex-direction: row;
     align-items: flex-start;
+  }
+  .book .cover-link {
+    flex: none;
   }
   .book .cover {
     width: 96px;
