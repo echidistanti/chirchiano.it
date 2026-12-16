@@ -9,8 +9,8 @@ index.html            versione italiana (/)
 en/index.html         versione inglese (/en/)
 assets/style.css      stile unico, tema chiaro/scuro dal sistema
 assets/main.js        email ricomposta e memoria della lingua scelta
-assets/fonts/         Newsreader e IBM Plex (licenza OFL, file inclusi)
-assets/img/           ritratto e copertine
+assets/fonts/         Inter (licenza OFL, file incluso)
+assets/img/           ritratto, copertine e mappa di Napoli (© OpenStreetMap)
 assets/og-it.png      anteprima per i social (IT)
 assets/og-en.png      anteprima per i social (EN)
 assets/favicon.svg
