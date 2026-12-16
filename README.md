@@ -10,7 +10,7 @@ en/index.html         versione inglese (/en/)
 assets/style.css      stile unico, tema chiaro/scuro dal sistema
 assets/main.js        email ricomposta e memoria della lingua scelta
 assets/fonts/         Inter (licenza OFL, file incluso)
-assets/img/           ritratto, copertine e mappa di Napoli (© OpenStreetMap)
+assets/img/           ritratto, copertine, mappa di Napoli (© OpenStreetMap) e sfondo-muro.jpg (foto di Kate Kopteva su Unsplash, licenza Unsplash)
 assets/og-it.png      anteprima per i social (IT)
 assets/og-en.png      anteprima per i social (EN)
 assets/favicon.svg
