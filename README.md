@@ -33,3 +33,7 @@ I testi stanno direttamente nei due file HTML: ogni modifica va fatta in entramb
 Per cambiare foto o copertine basta sostituire i file in `assets/img/` mantenendo lo stesso nome.
 
 Lingua: al primo accesso a `/` chi ha il browser in una lingua diversa dall'italiano va su `/en/`; dopo un clic sul selettore IT/EN vale la scelta fatta.
+
+## Loghi di terze parti
+
+In `assets/img/loghi/` ci sono i loghi ufficiali di LinkedIn (pacchetto «[in] Logo» di brand.linkedin.com), ORCID (ORCID Brand Library) e GitHub (brand.github.com), usati così come forniti e solo come link ai profili, secondo le linee guida dei rispettivi marchi. Sono marchi dei loro titolari. ResearchGate e Academia.edu non hanno un kit ufficiale scaricabile: per loro restano icone generiche.
