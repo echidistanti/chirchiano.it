@@ -8,7 +8,7 @@ Pagina personale di Emiliano Chirchiano: HTML statico, un foglio di stile, uno s
 index.html            versione italiana (/)
 en/index.html         versione inglese (/en/)
 assets/style.css      stile unico, tema chiaro/scuro dal sistema
-assets/main.js        email ricomposta e memoria della lingua scelta
+assets/main.js        email ricomposta, memoria della lingua scelta, avvio dei movimenti
 assets/fonts/         Inter (licenza OFL, file incluso)
 assets/img/           ritratto, copertine, mappa di Napoli (© OpenStreetMap) e sfondo-muro.jpg (foto di Kate Kopteva su Unsplash, licenza Unsplash)
 assets/og-it.png      anteprima per i social (IT)
@@ -33,6 +33,14 @@ I testi stanno direttamente nei due file HTML: ogni modifica va fatta in entramb
 Per cambiare foto o copertine basta sostituire i file in `assets/img/` mantenendo lo stesso nome.
 
 Lingua: al primo accesso a `/` chi ha il browser in una lingua diversa dall'italiano va su `/en/`; dopo un clic sul selettore IT/EN vale la scelta fatta.
+
+## Movimenti
+
+Ogni tessera ha un gesto breve che parte quando entra nello schermo e si ripete al passaggio del mouse; copertine, fogli e mappa seguono lo scroll.
+Lo stile è in fondo a `assets/style.css` (sezione "movimenti"), l'avvio in `assets/main.js`. I loghi ufficiali restano fermi.
+Con "riduci movimento" attivo nel sistema, o senza JavaScript, la pagina è ferma e completa.
+
+Se si modifica `style.css` o `main.js`, va cambiato anche il codice dopo `?v=` nei due HTML, altrimenti chi torna sul sito può vedere per qualche minuto la versione vecchia.
 
 ## Loghi di terze parti
 
