@@ -313,7 +313,8 @@ a.pill.ghost:hover {
   min-height: 150px;
   margin: 16px 0;
 }
-.book .cover {
+.book .cover,
+.book .scan {
   position: absolute;
   inset: 0;
   margin: auto;
@@ -321,6 +322,11 @@ a.pill.ghost:hover {
   height: auto;
   max-width: 72%;
   max-height: 100%;
+}
+.book .scan {
+  pointer-events: none;
+}
+.book .cover {
   border-radius: 8px;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
   background: #fff;
@@ -485,6 +491,9 @@ footer {
   .teach {
     grid-row: auto;
   }
+  .t-1 {
+    grid-column: auto;
+  }
   .works {
     grid-row: auto;
   }
@@ -528,7 +537,8 @@ footer {
     width: auto;
     height: 36px;
   }
-  .book .cover {
+  .book .cover,
+  .book .scan {
     max-width: 82%;
   }
 }
@@ -843,13 +853,26 @@ footer {
   .anim .book ~ .book {
     --verso: -1;
   }
-  .anim .book .cover {
+  .anim .book ~ .book ~ .book {
+    --verso: 1;
+  }
+  .anim .book .cover,
+  .anim .book .scan {
     --a: calc((var(--p, 0.5) - 0.5) * var(--verso));
     transform: perspective(700px) translateY(calc((0.5 - var(--p, 0.5)) * 18px)) rotateY(calc(var(--a) * 52deg));
+  }
+  .anim .book .cover {
     box-shadow: calc(var(--a) * -34px) 10px 24px rgba(0, 0, 0, 0.17);
     transition: translate 0.35s var(--soft);
     will-change: transform;
   }
+  .anim .book .scan {
+    transition: translate 0.35s var(--soft);
+  }
+  .anim .in .raggio {
+    animation: scansione 1.7s ease-in-out calc(var(--d, 0ms) + 0.6s) both;
+  }
+  .anim .book .cover-link:hover .scan,
   .anim .book .cover-link:hover .cover {
     translate: 0 -5px;
   }
@@ -938,6 +961,10 @@ footer {
 @keyframes cursore {
   0%, 100% { border-color: currentColor; }
   50% { border-color: transparent; }
+}
+@keyframes scansione {
+  0% { transform: none; }
+  100% { transform: translateY(305px); }
 }
 @keyframes spillo {
   0% { transform: translateY(-30px) scale(0.7); opacity: 0; }
